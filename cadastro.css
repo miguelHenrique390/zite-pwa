@@ -1,0 +1,180 @@
+/* ==========================================
+   ESTILOS EXCLUSIVOS PARA A PÁGINA DE CADASTRO
+   ========================================== */
+
+/* Garante que o corpo da página de cadastro ocupe a tela inteira e centralize o conteúdo */
+body:has(.form-container) {
+  background-color: #121212;
+  color: #e0e0e0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* Centraliza e estiliza o cabeçalho dentro da página de cadastro */
+body:has(.form-container) header {
+  width: 100%;
+  max-width: 500px;
+  text-align: left; /* Alinha o título com o início do formulário */
+  margin-bottom: 20px;
+  position: relative;
+}
+
+/* Estilização do botão voltar */
+.back-btn {
+  color: #4caf50;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  margin-bottom: 15px;
+  transition: color 0.2s;
+}
+
+.back-btn:hover {
+  color: #81c784;
+}
+
+body:has(.form-container) h1 {
+  color: #fff;
+  font-size: 2.2rem;
+  margin: 0;
+}
+
+/* O container do Formulário - Agora centralizado e expandido corretamente */
+.form-container {
+  background-color: #1e1e1e;
+  padding: 30px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  border: 1px solid #2d2d2d;
+}
+
+/* Grupos de entrada (Labels e Inputs) */
+.input-group {
+  margin-bottom: 22px;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  margin-bottom: 8px;
+  color: #aaa;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* Customização das caixas de texto e uploads */
+.input-group input[type="text"], 
+.input-group textarea,
+.input-group input[type="file"] {
+  background-color: #2a2a2a;
+  border: 1px solid #444;
+  padding: 12px;
+  color: white;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+  width: 100%;
+}
+
+.input-group input[type="text"]:focus, 
+.input-group textarea:focus {
+  border-color: #4caf50;
+  outline: none;
+}
+
+.input-group textarea {
+  min-height: 100px;
+  resize: vertical; /* Permite esticar apenas para baixo */
+}
+
+/* Área de Arrastar e Soltar Imagem (Drag and Drop) */
+#drop-zone {
+  border: 2px dashed #4caf50;
+  padding: 35px 20px;
+  text-align: center;
+  border-radius: 8px;
+  background-color: #2a2a2a;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+#drop-zone:hover {
+  background-color: #313131;
+  border-color: #81c784;
+}
+
+#drop-zone.hover {
+  background-color: #2e7d32;
+  border-color: #fff;
+}
+
+#drop-zone p {
+  color: #b0b0b0;
+  font-size: 0.95rem;
+}
+
+/* Botão de salvar grande e destacado no final */
+.save-btn {
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  width: 100%;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+  box-shadow: 0 4px 10px rgba(46, 125, 50, 0.3);
+}
+
+.save-btn:hover {
+  background-color: #388e3c;
+}
+
+
+  /* Botão de Áudio Customizado */
+.custom-audio-btn {
+  background-color: #2a2a2a;
+  border: 2px dashed #444;
+  padding: 14px;
+  color: #b0b0b0;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.2s ease-in-out;
+  width: 100%;
+  text-align: center;
+}
+
+.custom-audio-btn:hover {
+  background-color: #333333;
+  border-color: #4caf50;
+  color: #fff;
+}
+
+.audio-icon {
+  font-size: 1.2rem;
+  transition: transform 0.2s;
+}
+
+.custom-audio-btn:hover .audio-icon {
+  transform: scale(1.2);
+}
+
+/* Estado quando o áudio já foi selecionado */
+.custom-audio-btn.audio-loaded {
+  background-color: rgba(76, 175, 80, 0.1);
+  border: 2px solid #4caf50;
+  color: #81c784;
+}
